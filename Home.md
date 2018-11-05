@@ -8,21 +8,23 @@
 7.<a href="https://github.com/getlantern/download/wiki">蓝灯最新版</a><br>
 8.<a href="https://github.com/max2max/freess">免费v2ray账号</a><br>
 9.<a href="https://github.com/gfw-breaker/ssr-accounts">一键部署Shadowsocks服务</a><br>
-10.<a href=""></a><br>
+10.<a href="https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7">ss免费账号</a><br>
 11.<a href=""></a><br>
 12.<a href=""></a><br>
 13.<a href=""></a><br>
-<h1>SSR各版本</h1>
+<h2>SSR各版本</h2>
 14.<a href="https://github.com/erguotou520/electron-ssr/releases">electron-ssr</a><br>
 15.<a href="https://github.com/Alvin9999/new-pac/wiki">自由上网方法</a><br>
-10.<a href="https://github.com/free-vpn/chrome/releases">Chromium 71.0</a><br>
-10.<a href="https://github.com/icymind/VRouter/releases">VRouter</a><br>
-10.<a href=""></a><br>
-10.<a href=""></a><br>
-10.<a href=""></a><br>
-10.<a href=""></a><br>
-10.<a href=""></a><br>
-10.<a href=""></a><br>
-10.<a href=""></a><br>
-10.<a href=""></a><br>
-10.
+16.<a href="https://github.com/free-vpn/chrome/releases">Chromium 71.0</a><br>
+17.<a href="https://github.com/icymind/VRouter/releases">VRouter</a><br>
+18.<a href=""></a><br>
+19.<a href=""></a><br>
+<h2>Free_Browser</h2>
+20.<a href="https://www.puffinbrowser.com/windows/">Puffin</a><br>
+21.<a href="https://getcocoon.com/">Cocoon</a><br>
+21.<a href="https://rabb.it">Rabbit</a><br>
+21.<a href="https://gplayspace.com/index.html">XSpace</a><br>
+21.<a href="https://free-vpn.github.io/chrome/">Chrome开发版 71.0</a><br>
+19.<a href=""></a><br>
+19.<a href=""></a><br>
+19.<a href=""></a><br>

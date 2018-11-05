@@ -12,7 +12,7 @@
 11.<a href="https://github.com/SoftEtherVPN/SoftEtherVPN/releases">SoftEtherVPN</a><br>
 12.<a href="https://github.com/bannedbook/fanqiang/wiki">【FreeFangQiang】</a><br>
 13.<a href="https://github.com/Alvin9999/new-pac/wiki">【自由上门】</a><br>
-13-02.<a href=""></a><br>
+13-02.<a href="https://github.com/loremwalker/WebSiteUseful">【实用站点】</a><br>
 13-03.<a href=""></a><br>
 13-04.<a href=""></a><br>
 13-05.<a href=""></a><br>
@@ -24,7 +24,7 @@
 17.<a href="https://github.com/icymind/VRouter/releases">VRouter</a><br>
 18.<a href="https://apkpure.com/cn/upx-unblock-websites-proxy-browser-private-fast/net.upx.proxy.browser">【URX Proxy website browser】</a><br>
 19.<a href="https://apkpure.com/cn/aloha-browser-private-fast-browser-with-free-vpn/com.alohamobile.browser">【Aloha游览器＋免费虚拟私人网络VPN】</a><br>
-19-02.<a href=""></a><br>
+19-02.<a href="https://speedify.com/">Speedify</a><br>
 19-03.<a href=""></a><br>
 19-04.<a href=""></a><br>
 19-05.<a href=""></a><br>

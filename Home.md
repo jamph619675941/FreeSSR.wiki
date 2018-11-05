@@ -13,7 +13,7 @@
 12.<a href="https://github.com/bannedbook/fanqiang/wiki">【FreeFangQiang】</a><br>
 13.<a href="https://github.com/Alvin9999/new-pac/wiki">【自由上门】</a><br>
 13-02.<a href="https://github.com/loremwalker/WebSiteUseful">【实用站点】</a><br>
-13-03.<a href=""></a><br>
+13-03.<a href="https://github.com/xndroiddev/xndroid">【Xndroid】</a><br>
 13-04.<a href=""></a><br>
 13-05.<a href=""></a><br>
 
@@ -39,3 +39,7 @@
 25.<a href=""></a><br>
 26.<a href=""></a><br>
 27.<a href=""></a><br>
+
+<h2>应用商店</h2>
+<a href="https://apkpure.com/cn/">APKpure</a>
+

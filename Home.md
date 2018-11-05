@@ -9,15 +9,19 @@
 8.<a href="https://github.com/max2max/freess">免费v2ray账号</a><br>
 9.<a href="https://github.com/gfw-breaker/ssr-accounts">一键部署Shadowsocks服务</a><br>
 10.<a href="https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7">ss免费账号</a><br>
-11.<a href=""></a><br>
-12.<a href=""></a><br>
-13.<a href=""></a><br>
+11.<a href="https://github.com/SoftEtherVPN/SoftEtherVPN/releases">SoftEtherVPN</a><br>
+12.<a href="https://github.com/bannedbook/fanqiang/wiki">【FreeFangQiang】</a><br>
+13.<a href="https://github.com/Alvin9999/new-pac/wiki">【自由上门】</a><br>
+13-02.<a href=""></a><br>
+13-03.<a href=""></a><br>
+13-04.<a href=""></a><br>
+13-05.<a href=""></a><br>
 <h2>SSR各版本</h2>
 14.<a href="https://github.com/erguotou520/electron-ssr/releases">electron-ssr</a><br>
 15.<a href="https://github.com/Alvin9999/new-pac/wiki">自由上网方法</a><br>
 16.<a href="https://github.com/free-vpn/chrome/releases">Chromium 71.0</a><br>
 17.<a href="https://github.com/icymind/VRouter/releases">VRouter</a><br>
-18.<a href=""></a><br>
+18.<a href="https://apkpure.com/cn/upx-unblock-websites-proxy-browser-private-fast/net.upx.proxy.browser">【URX Proxy website browser】</a><br>
 19.<a href=""></a><br>
 <h2>Free_Browser</h2>
 20.<a href="https://www.puffinbrowser.com/windows/">Puffin</a><br>
